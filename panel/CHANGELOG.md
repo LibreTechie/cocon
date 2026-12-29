@@ -2,6 +2,9 @@
 
 ## Unreleased (2026-12-21)
 
+- A click on the battery icon opens `cocon-ctrl`, and with the clock on the
+  right a click on its notification dot opens the calendar: both did
+  nothing.
 - Optional bottom placement: `bottom=true` in `[panel]` moves the panel
   to the bottom edge (strut, calendar, notification popups and menus follow).
 - Panel background opacity: `opacity=0..100` in `[panel]` (default 100)
